@@ -15,7 +15,7 @@ jobs:
 
     strategy:
       matrix:
-        node-version: [22.x] # Update to match your local Node.js version
+        node-version: [26.x] # Update to match your local Node.js version
 
     steps:
       - name: Checkout the code
@@ -30,7 +30,7 @@ jobs:
         run: npm install
 
       - name: Build the project
-        run: npm run build
+        run: npm ci
 
       - name: Prevent 404 on SPA Refresh
         run: cp dist/index.html dist/404.html
