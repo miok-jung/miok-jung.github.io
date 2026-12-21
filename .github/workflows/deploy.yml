@@ -27,10 +27,10 @@ jobs:
           node-version: ${{ matrix.node-version }}
 
       - name: Install dependencies
-        run: npm install
+        run: npm ci
 
       - name: Build the project
-        run: npm ci
+        run: npm run build
 
       - name: Prevent 404 on SPA Refresh
         run: cp dist/index.html dist/404.html
