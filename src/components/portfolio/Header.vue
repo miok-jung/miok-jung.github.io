@@ -71,7 +71,7 @@ const changeMode = computed({
       <BaseButton @click="scrollToSection('home')" color="primary">
         {{ i18n.t('portfolio.header.navigation.home') }}
       </BaseButton>
-      <BaseButton href="/test">Test page</BaseButton>
+      <!-- <BaseButton href="/test">Test page</BaseButton> -->
 
       <BaseSelect v-model="selectLanguage" :options="optionsLanguage" />
       <BaseToggle v-model="changeMode" icon="lucide:sun" icon-off="lucide:moon" />
