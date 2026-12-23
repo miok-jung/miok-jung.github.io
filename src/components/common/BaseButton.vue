@@ -2,6 +2,7 @@
 import { Icon } from '@iconify/vue'
 
 interface Props {
+  align?: 'left' | 'center' | 'right'
   color?: 'grey' | 'primary'
   type?: 'flat' | 'outline'
 
@@ -14,6 +15,7 @@ interface Props {
 }
 
 const props = withDefaults(defineProps<Props>(), {
+  align: 'left',
   color: 'grey',
   type: 'flat',
   target: '_blank',
@@ -31,6 +33,7 @@ const props = withDefaults(defineProps<Props>(), {
       '--button-500': `var(--${props.color}-500)`,
       '--button-700': `var(--${props.color}-700)`,
       '--button-900': `var(--${props.color}-900)`,
+      'text-align': props.align,
     }"
   >
     <Icon
@@ -41,7 +44,7 @@ const props = withDefaults(defineProps<Props>(), {
       :height="props.iconSize"
     />
 
-    <p>
+    <p style="width: 100%">
       <slot />
     </p>
     <Icon
@@ -62,6 +65,7 @@ const props = withDefaults(defineProps<Props>(), {
       '--button-500': `var(--${props.color}-500)`,
       '--button-700': `var(--${props.color}-700)`,
       '--button-900': `var(--${props.color}-900)`,
+      'text-align': props.align,
     }"
     :target="props.target"
     :rel="props.target === '_blank' ? 'noopener noreferrer' : undefined"
@@ -101,7 +105,6 @@ a {
   font-weight: 400;
   line-height: 24px;
   border-radius: 4px;
-
   white-space: nowrap;
 
   transition:

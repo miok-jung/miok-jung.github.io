@@ -62,10 +62,10 @@ const copyEmail = async () => {
         </div>
         <p class="contact-card__desc">{{ EMAIL }}</p>
         <div class="contact-card__actions">
-          <BaseButton @click="copyEmail">
+          <BaseButton align="center" @click="copyEmail">
             {{ t('portfolio.contact.mail.copy') }}
           </BaseButton>
-          <BaseButton :href="`mailto:${EMAIL}`">
+          <BaseButton :href="`mailto:${EMAIL}`" align="center">
             {{ t('portfolio.contact.mail.send') }}
           </BaseButton>
         </div>
@@ -83,6 +83,7 @@ const copyEmail = async () => {
         <div class="contact-card__actions">
           <BaseButton
             href="https://www.figma.com/design/imiEE5YYowBdWvWdZdD79S/Project?node-id=22-2&t=dySbF0Oiy36mfMaN-1"
+            align="center"
           >
             {{ t('portfolio.contact.design.view_link') }}</BaseButton
           >

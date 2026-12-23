@@ -8,15 +8,16 @@
 
 ## Props
 
-| name         | type                  | required | default    | description                          |
-| ------------ | --------------------- | -------- | ---------- | ------------------------------------ |
-| href         | string                | ✖        | -          | 링크 주소를 지정하면 a 태그로 렌더링 |
-| color        | `'grey' \| 'primary'` | ✖        | `'grey'`   | 버튼 테마 색상                       |
-| type         | `'flat' \| 'outline'` | ✖        | `'flat'`   | 버튼 스타일 타입                     |
-| target       | `'_self' \| '_blank'` | ✖        | `'_blank'` | 링크 열기 방식                       |
-| icon         | string                | ✖        | -          | Iconify 아이콘 이름                  |
-| iconPosition | `'left' \| 'right'`   | ✖        | `'left'`   | 아이콘 위치                          |
-| iconSize     | string                | ✖        | `'16px'`   | 아이콘 크기                          |
+| name         | type                              | required | default    | description                          |
+| ------------ | --------------------------------- | -------- | ---------- | ------------------------------------ |
+| align        | `'left' \| 'center'` \| `'right'` | ✖        | `'left'`   | 폰트 정렬                            |
+| color        | `'grey' \| 'primary'`             | ✖        | `'grey'`   | 버튼 테마 색상                       |
+| type         | `'flat' \| 'outline'`             | ✖        | `'flat'`   | 버튼 스타일 타입                     |
+| href         | string                            | ✖        | -          | 링크 주소를 지정하면 a 태그로 렌더링 |
+| target       | `'_self' \| '_blank'`             | ✖        | `'_blank'` | 링크 열기 방식                       |
+| icon         | string                            | ✖        | -          | Iconify 아이콘 이름                  |
+| iconPosition | `'left' \| 'right'`               | ✖        | `'left'`   | 아이콘 위치                          |
+| iconSize     | string                            | ✖        | `'16px'`   | 아이콘 크기                          |
 
 <br /><br />
 
