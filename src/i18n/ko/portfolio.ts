@@ -16,15 +16,15 @@ export default {
     },
     career: {
       title: 'Career',
-      subtitle: '웹 퍼블리셔 혹은 웹 개발자로서 쌓아온 경력입니다.',
+      subtitle: '웹 퍼블리셔로서 제가 그동안 쌓아온 경력입니다.',
       present: '2026-03-16',
       items: [
         {
           company: '주식회사 아이팩토리',
-          role: '웹퍼블리셔',
-          from: '2022-07-01',
-          to: '',
-          tags: ['Vue3', 'Quasar Framework', 'HTML5', 'SCSS', 'TypeScript'],
+          role: '직책이 없는 회사. 웹퍼블리셔',
+          from: '2022-07-18',
+          to: '2026-03-16',
+          tags: ['Vue3', 'Vuetify', 'Quasar Framework', 'HTML5', 'SCSS', 'TypeScript', 'GitLab'],
           projects: [
             {
               name: 'Draft / Translate',
@@ -77,10 +77,10 @@ export default {
         },
         {
           company: '주식회사 믐',
-          role: '사원',
+          role: '사원. 웹개발자',
           from: '2021-05-01',
           to: '2022-01-01',
-          tags: ['HTML', 'CSS', 'JavaScript'],
+          tags: ['HTML5', 'CSS', 'JavaScript', 'Github'],
           projects: [
             {
               name: '믐 서비스 리뉴얼',
@@ -107,7 +107,7 @@ export default {
     },
     project: {
       title: 'Projects',
-      subtitle: '이전에 작업한 클론코드 프로젝트들입니다.',
+      subtitle: '미니 프로젝트 리스트 입니다.',
       back: '목록으로',
       items: [
         {
@@ -123,8 +123,7 @@ export default {
         {
           id: 'hanacard',
           title: '하나카드',
-          description:
-            '기업형 홈페이지를 기준으로 레이아웃과 UI 구조를 분석하여 퍼블리싱',
+          description: '기업형 홈페이지를 기준으로 레이아웃과 UI 구조를 분석하여 퍼블리싱',
           detail:
             '실제 웹사이트를 기반으로 UI를 분해하고 컴포넌트 단위로 재구성하여 구현했습니다. 정적 레이아웃 구조와 인터랙션을 분석하며 시맨틱 마크업과 CSS 구조 설계에 집중했습니다.',
           tags: ['XHTML', 'CSS2', 'jQuery'],
@@ -135,15 +134,13 @@ export default {
     },
     contact: {
       title: '저와 함께 일해봐요',
-      subtitle:
-        '저의 역량에 대해 더 궁금한 점이 있으시다면 편하게 문의해 주세요.',
+      subtitle: '저의 역량에 대해 더 궁금한 점이 있으시다면 편하게 문의해 주세요.',
       mail: {
         send: '메일 보내기',
         copy: '이메일 복사',
       },
       design: {
-        description:
-          '포트폴리오의 디자인 구성과 UI 흐름은 피그마에서 확인하실 수 있습니다.',
+        description: '포트폴리오의 디자인 구성과 UI 흐름은 피그마에서 확인하실 수 있습니다.',
         view_link: '디자인 보기 링크',
       },
     },
